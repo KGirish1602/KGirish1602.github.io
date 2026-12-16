@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girish Kandrampedu — AI/ML Engineer</title>
+<meta name="description" content="Girish Kandrampedu — AI/ML Engineer based in Bengaluru. Machine Learning, Data Science, EDA and AI-agent workflows.">
+<meta property="og:title" content="Girish Kandrampedu — AI/ML Engineer">
+<meta property="og:image" content="profile.jpg">
+<link rel="icon" href="profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#131317; --line:#24242b; --text:#ececf1; --muted:#9a9aa6;
+    --accent:#7cf2c4; --accent2:#8aa8ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,11,13,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .logo{font-weight:700;letter-spacing:.5px}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+
+  .hero{padding:96px 0 80px;display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--accent);border:1px solid rgba(124,242,196,.3);padding:6px 12px;border-radius:999px;margin-bottom:24px}
+  .tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:pulse 2s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  h1{font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-1.5px;margin-bottom:16px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:20px;color:var(--muted);margin-bottom:28px;max-width:540px}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--muted);margin-bottom:36px}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:12px 22px;border-radius:10px;font-weight:500;font-size:15px;transition:.2s}
+  .btn.primary{background:var(--accent);color:#06130e}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,242,196,.25)}
+  .btn.ghost{border:1px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--muted)}
+
+  .photo{position:relative;justify-self:center}
+  .photo img{width:min(360px,80vw);aspect-ratio:1;object-fit:cover;border-radius:24px;position:relative;z-index:1;border:1px solid var(--line)}
+  .photo::before{content:"";position:absolute;inset:-14px;border-radius:30px;background:linear-gradient(135deg,var(--accent),transparent 45%,var(--accent2));opacity:.55;filter:blur(2px)}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  .label{font-size:13px;color:var(--accent);margin-bottom:10px}
+  h2{font-size:34px;letter-spacing:-.5px;margin-bottom:36px}
+
+  .about p{font-size:18px;color:#c9c9d3;max-width:760px;margin-bottom:16px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;max-width:760px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .stat b{display:block;font-size:28px;color:var(--accent)}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:18px;transition:.2s}
+  .card:hover{border-color:#3a3a45}
+  .card-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+  .card h3{font-size:20px}
+  .card .when{font-size:13px;color:var(--muted)}
+  .card .org{color:var(--accent2);font-size:15px;margin-bottom:14px}
+  .card ul{padding-left:18px;color:#c9c9d3}
+  .card li{margin-bottom:6px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font-size:12px;padding:5px 11px;border-radius:999px;background:#1c1c22;border:1px solid var(--line);color:#c9c9d3}
+
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .skills .card{margin:0}
+  .skills h4{font-size:15px;margin-bottom:4px}
+  .skills p{font-size:13px;color:var(--muted)}
+
+  .contact{text-align:center}
+  .contact h2{margin-bottom:14px}
+  .contact p{color:var(--muted);max-width:560px;margin:0 auto 32px}
+  footer{padding:32px 0;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:820px){
+    nav ul{display:none}
+    .hero{grid-template-columns:1fr;padding-top:56px;text-align:left}
+    .photo{order:-1;justify-self:start}
+    .photo img{width:200px}
+    .skills,.stats{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">girish<span>.</span>ai</a>
+    <ul class="mono">
+      <li><a href="#about">about</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#education">education</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="tag mono"><i></i>Open to AI/ML, Data Science & Data Analyst roles</div>
+    <h1>Hi, I'm <span class="grad">Girish Kandrampedu</span></h1>
+    <p class="role">AI/ML Engineer building machine-learning models, data pipelines and AI-agent powered tools.</p>
+    <div class="meta mono">
+      <span>📍 Bengaluru, India</span>
+      <span>🎓 MCA (AI & ML) · 2026</span>
+      <span>💼 AI Intern @ Gammacode</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/girish-kandrampedu" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="photo"><img src="profile.jpg" alt="Portrait of Girish Kandrampedu"></div>
+</header>
+
+<section id="about">
+  <div class="wrap about reveal">
+    <div class="label mono">// about</div>
+    <h2>Turning data into decisions</h2>
+    <p>I'm an AI/ML engineer finishing my MCA in Artificial Intelligence & Machine Learning (2026), with a background in Computer Science. I work across the full data workflow — exploratory analysis, feature engineering, model building and visualisation — using Python, SQL, Pandas, NumPy, Scikit-learn and CatBoost.</p>
+    <p>At Gammacode I build internal AI tools: chatbots for business and testing use cases, and orchestrated AI agents that automate testing workflows and evaluate AI-driven application behaviour.</p>
+    <div class="stats">
+      <div class="stat"><b>10+ mo</b><span>AI industry experience</span></div>
+      <div class="stat"><b>720+</b><span>LinkedIn followers</span></div>
+      <div class="stat"><b>500+</b><span>Professional connections</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap reveal">
+    <div class="label mono">// experience</div>
+    <h2>Where I've worked</h2>
+    <div class="card">
+      <div class="card-head">
+        <h3>AI Intern</h3>
+        <span class="when mono">Mar 2026 — Present</span>
+      </div>
+      <div class="org">Gammacode · Internship · Bengaluru (Remote)</div>
+      <ul>
+        <li>Developed and enhanced company-internal tools focused on AI-powered workflows, automation and testing.</li>
+        <li>Built and improved internal chatbots for business and testing use cases.</li>
+        <li>Orchestrated AI agents to support automated testing workflows and evaluate AI-driven application behaviour.</li>
+        <li>Worked with AI-agent interactions, internal APIs and tooling to improve testing efficiency and workflow automation.</li>
+        <li>Collaborated with the team to gather requirements, validate AI functionality, find issues and refine tools for reliability and performance.</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">AI Agents</span><span class="chip">Chatbots</span><span class="chip">Test Automation</span><span class="chip">APIs</span><span class="chip">Data Engineering</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap reveal">
+    <div class="label mono">// skills</div>
+    <h2>Toolkit</h2>
+    <div class="skills">
+      <div class="card">
+        <h4>Languages & Data</h4>
+        <p>Core languages and data handling</p>
+        <div class="chips"><span class="chip">Python ✓ Assessed</span><span class="chip">SQL</span><span class="chip">Pandas</span><span class="chip">NumPy</span></div>
+      </div>
+      <div class="card">
+        <h4>Machine Learning</h4>
+        <p>Modelling and evaluation</p>
+        <div class="chips"><span class="chip">Scikit-learn</span><span class="chip">CatBoost</span><span class="chip">Machine Learning</span><span class="chip">AI Agents</span></div>
+      </div>
+      <div class="card">
+        <h4>Analytics & Engineering</h4>
+        <p>From raw data to insight</p>
+        <div class="chips"><span class="chip">EDA</span><span class="chip">Data Visualization</span><span class="chip">Data Science</span><span class="chip">Data Engineering</span><span class="chip">Problem Solving</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap reveal">
+    <div class="label mono">// education</div>
+    <h2>Education</h2>
+    <div class="card">
+      <div class="card-head">
+        <h3>Master of Computer Applications — AI & ML</h3>
+        <span class="when mono">Class of 2026</span>
+      </div>
+      <div class="org">Specialisation in Artificial Intelligence & Machine Learning</div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h3>Bachelor of Science — Computer Science</h3>
+        <span class="when mono">Jun 2020 — Jul 2023</span>
+      </div>
+      <div class="org">GATE Degree and PG College · Grade: 75%</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact reveal">
+    <div class="label mono">// contact</div>
+    <h2>Let's build something intelligent</h2>
+    <p>I'm open to AI/ML, Data Science and Data Analyst roles — on-site, hybrid or remote. The fastest way to reach me is LinkedIn.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="https://www.linkedin.com/in/girish-kandrampedu" target="_blank" rel="noopener">Message me on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mono">© <span id="y"></span> Girish Kandrampedu · Built with HTML & CSS</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
